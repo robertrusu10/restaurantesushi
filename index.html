@@ -3,117 +3,277 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Restaurante Sushi | Code By Rusu</title>
-    <!-- Fuentes de Alta Restauración -->
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <title>Kintsugi — Sushi de autor en Madrid</title>
+    <meta name="description" content="Alta cocina japonesa en Madrid. Sushi de autor, producto de lonja diaria y experiencia Omakase de 15 pases en barra. Reserve su mesa.">
+    <meta name="theme-color" content="#121211">
+
     <meta property="og:type" content="website">
-<meta property="og:url" content="https://robertrusu10.github.io/restaurantesushi/">
-<meta property="og:title" content="Restaurante Sushi | Code by Rusu">
-<meta property="og:description" content="Sushi artesanal elaborado al momento con ingredientes frescos de primera calidad. Reserva tu mesa o pide a domicilio.">
-<meta property="og:image" content="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=1200&q=80">
+    <meta property="og:url" content="https://robertrusu10.github.io/restaurantesushi/">
+    <meta property="og:title" content="Kintsugi — Sushi de autor en Madrid">
+    <meta property="og:description" content="Sushi de autor, producto de lonja diaria y experiencia Omakase de 15 pases en barra.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=1200&q=80">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <!-- CABECERA 3 COLUMNAS -->
-    <header class="header">
-        <a href="#" class="logo">Restaurante Sushi | Code By Rusu<span>.</span></a>
-        
-       <nav class="nav-links">
-    <a href="index.html">Inicio</a>
-    <a href="concepto.html">Concepto</a>
-    <a href="carta.html">La Carta</a>
-    <a href="omakase.html">Omakase</a>
-</nav>
+    <a class="skip-link" href="#main">Saltar al contenido</a>
 
-        <div class="header-right">
-            <a href="#reserva" class="btn-reserva-nav">Reservar Mesa</a>
+    <!-- ============ CABECERA ============ -->
+    <header class="site-header" data-header>
+        <div class="header-inner">
+            <a class="brand" href="index.html" aria-label="Kintsugi, ir al inicio">
+                <span class="brand-mark" aria-hidden="true">金</span>
+                <span class="brand-text"><span class="brand-name">Kintsugi</span><span class="brand-sub">鮨 · Madrid</span></span>
+            </a>
+            <nav class="main-nav" aria-label="Principal">
+                <ul>
+                    <li><a href="index.html" aria-current="page">Inicio</a></li>
+                    <li><a href="concepto.html">Concepto</a></li>
+                    <li><a href="carta.html">La Carta</a></li>
+                    <li><a href="omakase.html">Omakase</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button type="button" class="btn btn-gold btn-sm" data-reserva="mesa">Reservar mesa</button>
+                <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Abrir menú"><span></span><span></span></button>
+            </div>
         </div>
     </header>
 
-    <!-- HERO SECTION -->
-    <section class="hero">
-        <div class="hero-content">
-            <span class="sub-tag">Alta Cocina Japonesa</span>
-            <h1>El arte de la precisión efímera.</h1>
-            <p>Ingredientes de subasta diaria en Tokio, técnica ancestral y un respeto absoluto por el producto. Vive la experiencia Omakase.</p>
-            <a href="#menu" class="btn-primary">Descubrir la Carta</a>
+    <div class="mobile-nav" id="mobile-nav">
+        <ol>
+            <li><a href="index.html" aria-current="page"><span>01</span>Inicio</a></li>
+            <li><a href="concepto.html"><span>02</span>Concepto</a></li>
+            <li><a href="carta.html"><span>03</span>La Carta</a></li>
+            <li><a href="omakase.html"><span>04</span>Omakase</a></li>
+        </ol>
+        <div class="mobile-nav-foot">
+            <p>Martes a sábado · 13:30–15:30 · 20:00–23:30<br>Proyecto conceptual · Demo interactiva</p>
+            <button type="button" class="btn btn-gold btn-block" data-reserva="mesa">Reservar mesa</button>
         </div>
-    </section>
+    </div>
 
-    <!-- MENÚ INTERACTIVO (EL RETO TÉCNICO) -->
-    <section id="menu" class="menu-section">
-        <div class="section-title">
-            <span class="sub-tag">Menú</span>
-            <h2>Nuestras Creaciones</h2>
-        </div>
+    <main id="main">
 
-        <!-- Pestañas de navegación del menú -->
-        <div class="menu-tabs">
-            <button class="tab-btn active" data-target="nigiris">Nigiris Especiales</button>
-            <button class="tab-btn" data-target="uramakis">Uramakis de Autor</button>
-            <button class="tab-btn" data-target="bebidas">Sakes & Cócteles</button>
-        </div>
-
-        <!-- Contenido: Nigiris (Activo por defecto) -->
-        <div class="tab-content active" id="nigiris">
-            <div class="menu-grid">
-                <div class="menu-item">
-                    <img src="https://images.unsplash.com/photo-1611143669185-af224c5e3252?auto=format&fit=crop&w=600&q=80" alt="Nigiri Toro">
-                    <div class="menu-info">
-                        <h3>O-Toro con Caviar Beluga</h3>
-                        <p>Ventresca de atún rojo Balfegó, madurada 15 días, pan de oro y caviar iraní.</p>
-                        <span class="price">18 € / ud</span>
+        <!-- ============ HERO ============ -->
+        <section class="hero theme-dark" aria-labelledby="hero-title">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow" data-reveal><span class="num">鮨</span><span class="rule"></span>Alta cocina japonesa · Madrid</p>
+                    <h1 class="display" id="hero-title" data-reveal style="--d:.08s">El arte de la <em>precisión</em> efímera.</h1>
+                    <p class="lead" data-reveal style="--d:.16s">Pescado de lonja seleccionado cada mañana, arroz a temperatura corporal y un cuchillo que no tiene prisa. Doce asientos frente al itamae.</p>
+                    <div class="hero-ctas" data-reveal style="--d:.24s">
+                        <button type="button" class="btn btn-gold" data-reserva="mesa">Reservar mesa <svg class="arrow" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5h17M13 1l4 4-4 4"/></svg></button>
+                        <a class="link-line" href="carta.html">Descubrir la carta <svg class="arrow" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5h17M13 1l4 4-4 4"/></svg></a>
                     </div>
                 </div>
-                <div class="menu-item">
-                    <img src="https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?auto=format&fit=crop&w=600&q=80" alt="Nigiri Wagyu">
-                    <div class="menu-info">
-                        <h3>Wagyu A5 Flameado</h3>
-                        <p>Corte de ternera japonesa de Kagoshima, sopleteado con salsa tare trufada.</p>
-                        <span class="price">22 € / ud</span>
+
+                <figure class="hero-figure" data-reveal style="--d:.12s">
+                    <div class="frame">
+                        <img src="https://images.unsplash.com/photo-1615361200141-f45040f367be?auto=format&fit=crop&w=900&q=78"
+                             srcset="https://images.unsplash.com/photo-1615361200141-f45040f367be?auto=format&fit=crop&w=600&q=75 600w,
+                                     https://images.unsplash.com/photo-1615361200141-f45040f367be?auto=format&fit=crop&w=900&q=78 900w,
+                                     https://images.unsplash.com/photo-1615361200141-f45040f367be?auto=format&fit=crop&w=1300&q=78 1300w"
+                             sizes="(max-width: 960px) 100vw, 40vw"
+                             width="900" height="1125" alt="Nigiri de salmón sostenido con palillos sobre fondo negro" fetchpriority="high">
                     </div>
+                    <figcaption><span>Fig. 01 — Nigiri, servido al momento</span><span>握り</span></figcaption>
+                </figure>
+            </div>
+
+            <span class="hero-vertical" aria-hidden="true">金継ぎ · 鮨</span>
+
+            <div class="container hero-meta" data-reveal style="--d:.3s">
+                <dl>
+                    <div><dt>Barra</dt><dd>12 asientos</dd></div>
+                    <div><dt>Omakase</dt><dd>15 pases · 160 €</dd></div>
+                    <div><dt>Producto</dt><dd>Lonja diaria</dd></div>
+                    <div><dt>Abierto</dt><dd>Martes a sábado</dd></div>
+                </dl>
+            </div>
+        </section>
+
+        <!-- ============ 01 · CONCEPTO ============ -->
+        <section class="section theme-paper" aria-labelledby="concepto-title">
+            <div class="container split">
+                <div class="col-a">
+                    <p class="eyebrow" data-reveal><span class="num">01</span><span class="rule"></span>Concepto</p>
+                    <h2 class="h2" id="concepto-title" data-reveal style="margin-top:1.6rem">Pocos ingredientes. <em>Ninguna</em> prisa.</h2>
+                    <div class="prose measure" data-reveal style="margin-top:2rem">
+                        <p>Kintsugi es el arte japonés de reparar la cerámica rota con oro. No esconde la grieta: la convierte en la parte más bella de la pieza.</p>
+                        <p>En nuestra barra aplicamos la misma idea al producto. No lo disfrazamos; lo cortamos, lo maduramos y lo servimos en su punto exacto, delante de usted.</p>
+                    </div>
+                    <p data-reveal style="margin-top:2.4rem"><a class="link-line" href="concepto.html">Conocer nuestra historia <svg class="arrow" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5h17M13 1l4 4-4 4"/></svg></a></p>
+                </div>
+
+                <div class="col-b">
+                    <ol class="pillars">
+                        <li class="pillar" data-reveal>
+                            <span class="num">一</span>
+                            <h3>La lonja</h3>
+                            <p>Atún rojo de almadraba, pescado de roca gallego y piezas seleccionadas en Toyosu. Lo que no está a la altura, no entra.</p>
+                        </li>
+                        <li class="pillar" data-reveal style="--d:.08s">
+                            <span class="num">二</span>
+                            <h3>El arroz</h3>
+                            <p>Koshihikari de grano corto, vinagre de arroz rojo envejecido y servido a 37 °C: la temperatura de la mano.</p>
+                        </li>
+                        <li class="pillar" data-reveal style="--d:.16s">
+                            <span class="num">三</span>
+                            <h3>El cuchillo</h3>
+                            <p>Cada corte se decide frente al cliente. Grosor, ángulo y maduración cambian según la pieza y el día.</p>
+                        </li>
+                    </ol>
                 </div>
             </div>
-        </div>
+        </section>
 
-        <!-- Contenido: Uramakis (Oculto por defecto) -->
-        <div class="tab-content" id="uramakis">
-            <div class="menu-grid">
-                <div class="menu-item">
-                    <img src="https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=600&q=80" alt="Uramaki Dragón">
-                    <div class="menu-info">
-                        <h3>Golden Dragon Roll</h3>
+        <!-- ============ 02 · SELECCIÓN DE LA CARTA ============ -->
+        <section class="section theme-dark" aria-labelledby="seleccion-title">
+            <div class="container">
+                <header class="section-head section-head--split">
+                    <p class="eyebrow" data-reveal><span class="num">02</span><span class="rule"></span>Selección de la carta</p>
+                    <h2 class="h2" id="seleccion-title" data-reveal>Lo que el itamae <em>recomienda</em> esta temporada.</h2>
+                    <div data-reveal style="--d:.1s">
+                        <p class="muted">Una muestra de la carta. Los precios de nigiri son por pieza; los makis de autor, por ración de ocho.</p>
+                        <p style="margin-top:1.4rem"><a class="link-line" href="carta.html">Ver la carta completa <svg class="arrow" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5h17M13 1l4 4-4 4"/></svg></a></p>
+                    </div>
+                </header>
+
+                <div class="dish-grid">
+                    <article class="dish-card" data-reveal>
+                        <a href="carta.html#nigiri" class="media" aria-label="Ver nigiri en la carta">
+                            <img src="https://images.unsplash.com/photo-1514190051997-0f6f39ca5cde?auto=format&fit=crop&w=640&h=800&q=75" width="640" height="800" loading="lazy" decoding="async" alt="Selección de nigiri con ikura y tamago">
+                        </a>
+                        <div class="meta"><span class="cat">Nigiri</span><span class="price">18 € <small>/ ud</small></span></div>
+                        <h3>O-Toro con caviar</h3>
+                        <p>Ventresca de atún rojo madurada 15 días, caviar y una lámina de pan de oro.</p>
+                    </article>
+                    <article class="dish-card" data-reveal style="--d:.08s">
+                        <a href="carta.html#sashimi" class="media" aria-label="Ver sashimi en la carta">
+                            <img src="https://images.unsplash.com/photo-1534482421-64566f976cfa?auto=format&fit=crop&w=640&h=800&q=75" width="640" height="800" loading="lazy" decoding="async" alt="Cuenco de sashimi variado con pepino y cítricos">
+                        </a>
+                        <div class="meta"><span class="cat">Sashimi</span><span class="price">38 €</span></div>
+                        <h3>Moriawase del día</h3>
+                        <p>Doce cortes elegidos esa mañana en la lonja, con wasabi fresco rallado en piel de tiburón.</p>
+                    </article>
+                    <article class="dish-card" data-reveal style="--d:.16s">
+                        <a href="carta.html#makis" class="media" aria-label="Ver makis de autor en la carta">
+                            <img src="https://images.unsplash.com/photo-1582450871972-ab5ca641643d?auto=format&fit=crop&w=640&h=800&q=75" width="640" height="800" loading="lazy" decoding="async" alt="Maki de anguila glaseada con aguacate y sésamo">
+                        </a>
+                        <div class="meta"><span class="cat">Makis de autor</span><span class="price">28 €</span></div>
+                        <h3>Golden Dragon</h3>
                         <p>Anguila glaseada, langostino en tempura, aguacate y perlas de yuzu.</p>
-                        <span class="price">28 €</span>
-                    </div>
+                    </article>
+                    <article class="dish-card" data-reveal style="--d:.24s">
+                        <a href="carta.html#nigiri" class="media" aria-label="Ver nigiri en la carta">
+                            <img src="https://images.unsplash.com/photo-1583623025817-d180a2221d0a?auto=format&fit=crop&w=640&h=800&q=75" width="640" height="800" loading="lazy" decoding="async" alt="Nigiri de salmón con sésamo sobre pizarra negra">
+                        </a>
+                        <div class="meta"><span class="cat">Nigiri</span><span class="price">22 € <small>/ ud</small></span></div>
+                        <h3>Wagyu A5 flameado</h3>
+                        <p>Corte de Kagoshima sopleteado al momento con tare trufada y sal ahumada.</p>
+                    </article>
                 </div>
-                <div class="menu-item">
-                    <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=600&q=80" alt="Spicy Tuna">
-                    <div class="menu-info">
-                        <h3>Volcano Spicy Tuna</h3>
-                        <p>Atún picante, tobiko negro, crujiente de tempura y mayonesa de sésamo tostado.</p>
-                        <span class="price">24 €</span>
+            </div>
+        </section>
+
+        <!-- ============ 03 · OMAKASE ============ -->
+        <section class="section theme-paper" aria-labelledby="omakase-title">
+            <div class="container split split--center">
+                <figure class="figure col-wide-a" data-reveal>
+                    <div class="frame ratio-45">
+                        <img src="https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56?auto=format&fit=crop&w=900&h=1125&q=75" width="900" height="1125" loading="lazy" decoding="async" alt="Bandeja negra con una secuencia de nigiri y palillos">
+                    </div>
+                    <figcaption><span>Fig. 02 — La secuencia de nigiri</span><span>お任せ</span></figcaption>
+                </figure>
+
+                <div class="col-b" style="grid-column: 8 / -1;">
+                    <p class="eyebrow" data-reveal><span class="num">03</span><span class="rule"></span>Experiencia Omakase</p>
+                    <h2 class="h2" data-reveal id="omakase-title" style="margin-top:1.6rem">Quince pases. <em>Una</em> barra.</h2>
+                    <p class="lead" data-reveal style="margin-top:1.6rem">お任せ — «lo dejo en sus manos». Un recorrido que cambia cada día según la lonja, servido pieza a pieza a doce comensales.</p>
+                    <dl class="facts" data-reveal style="margin-top:2.4rem">
+                        <div><dt>Precio</dt><dd>160 € por persona</dd></div>
+                        <div><dt>Duración</dt><dd>2 h 15 min aprox.</dd></div>
+                        <div><dt>Turnos</dt><dd>19:30 · 22:00</dd></div>
+                        <div><dt>Maridaje</dt><dd>Sake +85 € · Sin alcohol +45 €</dd></div>
+                    </dl>
+                    <div class="hero-ctas" data-reveal style="margin-top:2.4rem">
+                        <button type="button" class="btn btn-ink" data-reserva="omakase">Reservar barra <svg class="arrow" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5h17M13 1l4 4-4 4"/></svg></button>
+                        <a class="link-line" href="omakase.html">Ver el recorrido</a>
                     </div>
                 </div>
             </div>
-        </div>
+        </section>
 
-        <!-- Contenido: Bebidas (Oculto por defecto) -->
-        <div class="tab-content" id="bebidas">
-            <div class="menu-grid">
-                <div class="menu-item">
-                    <img src="img/botella-sake.webp" alt="Dassai 23 Junmai Daiginjo">
-                    <div class="menu-info">
-                        <h3>Dassai 23 Junmai Daiginjo</h3>
-                        <p>El sake más pulido del mundo. Notas florales, melón y un final sedoso.</p>
-                        <span class="price">120 € / Botella</span>
+        <!-- ============ 04 · CITA ============ -->
+        <section class="section-tight theme-dark theme-dark-2" aria-label="Cita del itamae">
+            <div class="container">
+                <blockquote data-reveal>
+                    <p class="quote">«El mejor nigiri es el que se come en los primeros diez segundos. Después, ya es otro plato.»</p>
+                    <cite class="quote-cite">— Itamae de Kintsugi</cite>
+                </blockquote>
+            </div>
+        </section>
+
+        <!-- ============ 05 · RESERVA ============ -->
+        <section class="section theme-dark cta-band" aria-labelledby="reserva-title-band">
+            <div class="container">
+                <p class="eyebrow" data-reveal style="margin-bottom:2rem"><span class="num">04</span><span class="rule"></span>Reservas</p>
+                <div class="cta-band-inner">
+                    <h2 class="display" id="reserva-title-band" data-reveal>Le guardamos <em>un sitio</em> en la barra.</h2>
+                    <div class="cta-band-actions" data-reveal style="--d:.1s">
+                        <button type="button" class="btn btn-gold" data-reserva="mesa">Reservar mesa <svg class="arrow" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5h17M13 1l4 4-4 4"/></svg></button>
+                        <p>Martes a sábado · Comida y cena<br>Reservas con hasta 60 días de antelación</p>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <script src="js/app.js"></script>
+    </main>
+
+    <!-- ============ PIE ============ -->
+    <footer class="site-footer theme-dark">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <p class="big">Kintsugi <span class="kanji">金継ぎ</span></p>
+                    <p>Sushi de autor en barra de hinoki. Producto de lonja, arroz a temperatura corporal y un cuchillo que no tiene prisa.</p>
+                </div>
+                <div class="footer-col">
+                    <h2>Horario</h2>
+                    <div class="hours">
+                        <p><strong>Martes a sábado</strong>Comida 13:30 – 15:30<br>Cena 20:00 – 23:30</p>
+                        <p><strong>Barra Omakase</strong>Turnos 19:30 y 22:00</p>
+                        <p><strong>Domingo y lunes</strong>Cerrado</p>
+                    </div>
+                </div>
+                <nav class="footer-col" aria-label="Navegación del pie de página">
+                    <h2>Navegación</h2>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="concepto.html">Concepto</a></li>
+                        <li><a href="carta.html">La Carta</a></li>
+                        <li><a href="omakase.html">Omakase</a></li>
+                    </ul>
+                </nav>
+                <div class="footer-col">
+                    <h2>Contacto</h2>
+                    <p class="demo-tag">Proyecto conceptual · Demo interactiva</p>
+                    <button type="button" class="btn btn-gold btn-sm" data-reserva="mesa">Reservar mesa</button>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© <span data-year>2026</span> Kintsugi Madrid</p>
+                <p class="credit">Web demo diseñada por Code by Rusu</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js" defer></script>
 </body>
 </html>

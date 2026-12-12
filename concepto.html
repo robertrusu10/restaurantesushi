@@ -3,42 +3,269 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Restaurante Sushi | Concepto</title>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <title>Concepto — Kintsugi, sushi de autor en Madrid</title>
+    <meta name="description" content="Nuestra historia y filosofía: la lonja, el arroz y el cuchillo. Un espacio de madera de hinoki para doce comensales en barra.">
+    <meta name="theme-color" content="#121211">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Concepto — Kintsugi, sushi de autor en Madrid">
+    <meta property="og:description" content="Nuestra historia y filosofía: la lonja, el arroz y el cuchillo. Un espacio de madera de hinoki para doce comensales en barra.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=1200&q=80">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <!-- CABECERA -->
-    <header class="header">
-        <a href="index.html" class="logo">Restaurante Sushi | Code By Rusu<span>.</span></a>
-        <nav class="nav-links">
-            <a href="index.html">Inicio</a>
-            <a href="concepto.html" style="color: var(--gold);">Concepto</a>
-            <a href="carta.html">La Carta</a>
-            <a href="omakase.html">Omakase</a>
-        </nav>
-        <div class="header-right">
-            <a href="omakase.html#reserva" class="btn-reserva-nav">Reservar Mesa</a>
+    <a class="skip-link" href="#main">Saltar al contenido</a>
+
+    <!-- ============ CABECERA ============ -->
+    <header class="site-header" data-header>
+        <div class="header-inner">
+            <a class="brand" href="index.html" aria-label="Kintsugi, ir al inicio">
+                <span class="brand-mark" aria-hidden="true">金</span>
+                <span class="brand-text"><span class="brand-name">Kintsugi</span><span class="brand-sub">鮨 · Madrid</span></span>
+            </a>
+            <nav class="main-nav" aria-label="Principal">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="concepto.html" aria-current="page">Concepto</a></li>
+                    <li><a href="carta.html">La Carta</a></li>
+                    <li><a href="omakase.html">Omakase</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button type="button" class="btn btn-gold btn-sm" data-reserva="mesa">Reservar mesa</button>
+                <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Abrir menú"><span></span><span></span></button>
+            </div>
         </div>
     </header>
 
-    <!-- SECCIÓN CONCEPTO -->
-    <section style="padding: 160px 10% 100px; display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; max-width: 1300px; margin: 0 auto;">
-        <div>
-            <span class="sub-tag">Nuestra Filosofía</span>
-            <h1 style="font-size: 3.5rem; margin-bottom: 30px; line-height: 1.1;">La belleza de la imperfección.</h1>
-            <p style="color: var(--text-muted); line-height: 1.8; margin-bottom: 20px;">
-                Kintsugi (金継ぎ) es el arte japonés de reparar cerámica rota con polvo de oro. Creemos que las cicatrices cuentan una historia. En nuestra cocina, aplicamos este mismo respeto: no disfrazamos el producto, elevamos su esencia natural.
-            </p>
-            <p style="color: var(--text-muted); line-height: 1.8;">
-                Nuestros pescados provienen directamente de la subasta de Toyosu en Tokio y de las lonjas gallegas más exclusivas, madurados en cámaras personalizadas para alcanzar su pico máximo de umami.
-            </p>
+    <div class="mobile-nav" id="mobile-nav">
+        <ol>
+            <li><a href="index.html"><span>01</span>Inicio</a></li>
+            <li><a href="concepto.html" aria-current="page"><span>02</span>Concepto</a></li>
+            <li><a href="carta.html"><span>03</span>La Carta</a></li>
+            <li><a href="omakase.html"><span>04</span>Omakase</a></li>
+        </ol>
+        <div class="mobile-nav-foot">
+            <p>Martes a sábado · 13:30–15:30 · 20:00–23:30<br>Proyecto conceptual · Demo interactiva</p>
+            <button type="button" class="btn btn-gold btn-block" data-reserva="mesa">Reservar mesa</button>
         </div>
-        <div>
-            <img src="https://images.unsplash.com/photo-1559314809-0d155014e29e?auto=format&fit=crop&w=800&q=80" alt="Chef preparando sushi" style="width: 100%; border-radius: 4px; border: 1px solid rgba(212, 175, 55, 0.2);">
-        </div>
-    </section>
+    </div>
 
+    <main id="main">
+
+        <!-- ============ HERO CONCEPTO ============ -->
+        <section class="page-hero theme-dark" aria-labelledby="page-title">
+            <span class="bg-kanji" aria-hidden="true">継</span>
+            <div class="container page-hero-grid">
+                <div class="page-hero-copy">
+                    <p class="eyebrow" data-reveal><span class="num">金継ぎ</span><span class="rule"></span>Concepto</p>
+                    <h1 class="h1" id="page-title" data-reveal style="--d:.08s">La belleza de la <em>imperfección</em>.</h1>
+                </div>
+                <div class="page-hero-aside" data-reveal style="--d:.16s">
+                    <p class="lead">Kintsugi es el arte japonés de reparar la cerámica rota con polvo de oro. Creemos que las cicatrices cuentan una historia, y que el producto no necesita disfraz.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ 01 · HISTORIA ============ -->
+        <section class="section theme-paper" aria-labelledby="historia-title">
+            <div class="container split">
+                <div class="col-a">
+                    <p class="eyebrow" data-reveal><span class="num">01</span><span class="rule"></span>Historia</p>
+                    <h2 class="h2" id="historia-title" data-reveal style="margin-top:1.6rem">De una barra en Ginza a una calle de <em>Madrid</em>.</h2>
+                    <div class="prose measure" data-reveal style="margin-top:2rem">
+                        <p>Nuestro itamae pasó once años detrás de barras de Tokio aprendiendo lo que no aparece en ningún libro: cuándo una pieza está lista, cuánto aprieta la mano, cuánto calla el cocinero.</p>
+                        <p>Kintsugi nace en Madrid con esa misma escala: una barra de madera de hinoki, una sala pequeña y un menú que se escribe cada mañana, después de pasar por la lonja.</p>
+                    </div>
+                    <figure class="figure" data-reveal style="margin-top:3rem">
+                        <div class="frame ratio-32">
+                            <img src="https://images.unsplash.com/photo-1611143669185-af224c5e3252?auto=format&fit=crop&w=900&h=600&q=75" width="900" height="600" loading="lazy" decoding="async" alt="Mesa con una selección de makis, nigiri y salsas vista desde arriba">
+                        </div>
+                        <figcaption><span>Fig. 01 — Servicio de mediodía</span><span>昼</span></figcaption>
+                    </figure>
+                </div>
+                <div class="col-b">
+                    <ol class="timeline">
+                        <li data-reveal>
+                            <span class="year">2009</span>
+                            <div><h3>Aprendiz en Tokio</h3><p>Tres años lavando arroz antes de tocar el pescado. La disciplina del shari como primera lección.</p></div>
+                        </li>
+                        <li data-reveal style="--d:.06s">
+                            <span class="year">2015</span>
+                            <div><h3>Itamae en Ginza</h3><p>Al frente de una barra de ocho asientos. Allí se define el estilo: arroz templado, cortes finos y poca salsa.</p></div>
+                        </li>
+                        <li data-reveal style="--d:.12s">
+                            <span class="year">2020</span>
+                            <div><h3>Regreso al producto español</h3><p>Viajes a las lonjas de Galicia, Huelva y Barbate. El atún de almadraba y el marisco atlántico encuentran su sitio en el nigiri.</p></div>
+                        </li>
+                        <li data-reveal style="--d:.18s">
+                            <span class="year">2023</span>
+                            <div><h3>Apertura de Kintsugi</h3><p>Doce asientos en barra, veinticuatro en sala y una sala privada para ocho. Mismo cuchillo, nueva ciudad.</p></div>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ 02 · FILOSOFÍA ============ -->
+        <section class="section theme-dark" aria-labelledby="filosofia-title">
+            <div class="container">
+                <header class="section-head section-head--split">
+                    <p class="eyebrow" data-reveal><span class="num">02</span><span class="rule"></span>Filosofía del producto</p>
+                    <h2 class="h2" id="filosofia-title" data-reveal>Tres cosas importan. <em>Solo</em> tres.</h2>
+                    <p class="muted" data-reveal style="--d:.1s">Todo lo que sucede en la barra se puede explicar con la lonja, el arroz y el cuchillo. El resto es servicio, silencio y tiempo.</p>
+                </header>
+
+                <div class="triad">
+                    <article class="triad-item" data-reveal>
+                        <span class="big-kanji" aria-hidden="true">魚</span>
+                        <p class="eyebrow"><span class="num">一</span><span class="rule"></span>La lonja</p>
+                        <h3 class="h3">Producto del día, o nada.</h3>
+                        <p>Compramos cada mañana. Si el pescado no alcanza el nivel, desaparece de la carta sin dar explicaciones.</p>
+                        <ul>
+                            <li>Atún rojo de almadraba, Barbate</li>
+                            <li>Pescado de roca y marisco gallego</li>
+                            <li>Piezas seleccionadas en Toyosu, Tokio</li>
+                            <li>Maduración en cámara propia de 3 a 15 días</li>
+                        </ul>
+                    </article>
+                    <article class="triad-item" data-reveal style="--d:.08s">
+                        <span class="big-kanji" aria-hidden="true">米</span>
+                        <p class="eyebrow"><span class="num">二</span><span class="rule"></span>El arroz</p>
+                        <h3 class="h3">El shari es la mitad del nigiri.</h3>
+                        <p>Grano corto koshihikari, lavado a mano y cocido en pequeñas tandas para que nunca espere más de una hora.</p>
+                        <ul>
+                            <li>Vinagre de arroz rojo akazu, envejecido</li>
+                            <li>Servido a 37 °C, temperatura corporal</li>
+                            <li>Sin azúcar añadido</li>
+                            <li>Cocción cada 45 minutos durante el servicio</li>
+                        </ul>
+                    </article>
+                    <article class="triad-item" data-reveal style="--d:.16s">
+                        <span class="big-kanji" aria-hidden="true">刀</span>
+                        <p class="eyebrow"><span class="num">三</span><span class="rule"></span>El cuchillo</p>
+                        <h3 class="h3">Cada corte se decide delante de usted.</h3>
+                        <p>Grosor, ángulo y temperatura cambian según la pieza. El yanagiba se afila a mano antes de cada servicio.</p>
+                        <ul>
+                            <li>Yanagiba de acero blanco forjado en Sakai</li>
+                            <li>Corte en un solo movimiento, sin sierra</li>
+                            <li>Pieza servida directamente en su mano</li>
+                            <li>Diez segundos entre el corte y el plato</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ 03 · EL ESPACIO ============ -->
+        <section class="section theme-paper" aria-labelledby="espacio-title">
+            <div class="container">
+                <header class="section-head section-head--split">
+                    <p class="eyebrow" data-reveal><span class="num">03</span><span class="rule"></span>El espacio</p>
+                    <h2 class="h2" id="espacio-title" data-reveal>Madera, piedra y <em>luz baja</em>.</h2>
+                    <p class="muted" data-reveal style="--d:.1s">Un local pensado para escuchar el cuchillo. Barra de hinoki de una sola pieza, paredes de estuco a la cal y una iluminación que deja el protagonismo al plato.</p>
+                </header>
+
+                <div class="space-grid">
+                    <figure class="figure s1" data-reveal>
+                        <div class="frame ratio-32">
+                            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&h=800&q=75"
+                                 srcset="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&h=467&q=75 700w,
+                                         https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&h=800&q=75 1200w"
+                                 sizes="(max-width: 860px) 100vw, 58vw"
+                                 width="1200" height="800" loading="lazy" decoding="async" alt="Sala del restaurante con madera oscura y luz tenue">
+                        </div>
+                        <figcaption><span>La sala · 24 cubiertos</span><span>座敷</span></figcaption>
+                    </figure>
+                    <figure class="figure s2" data-reveal style="--d:.08s">
+                        <div class="frame ratio-34">
+                            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=700&h=933&q=75" width="700" height="933" loading="lazy" decoding="async" alt="Mesa servida con copas y un plato de autor">
+                        </div>
+                        <figcaption><span>Sala privada · 8 personas</span><span>個室</span></figcaption>
+                    </figure>
+                    <figure class="figure s3" data-reveal>
+                        <div class="frame ratio-32">
+                            <img src="https://images.unsplash.com/photo-1617093727343-374698b1b08d?auto=format&fit=crop&w=900&h=600&q=75" width="900" height="600" loading="lazy" decoding="async" alt="Piezas de maki sobre superficie negra con palillos">
+                        </div>
+                        <figcaption><span>La barra · 12 asientos</span><span>カウンター</span></figcaption>
+                    </figure>
+                    <div class="s-text" data-reveal style="--d:.1s">
+                        <dl class="facts">
+                            <div><dt>Barra</dt><dd>Hinoki de una pieza</dd></div>
+                            <div><dt>Sala</dt><dd>24 cubiertos</dd></div>
+                            <div><dt>Privado</dt><dd>Hasta 8 personas</dd></div>
+                            <div><dt>Música</dt><dd>Ninguna</dd></div>
+                        </dl>
+                    </div>
+                </div>
+
+                <div class="stats">
+                    <div data-reveal><strong>12</strong><span>Asientos en barra</span></div>
+                    <div data-reveal style="--d:.08s"><strong>37 °C</strong><span>Temperatura del arroz</span></div>
+                    <div data-reveal style="--d:.16s"><strong>10 s</strong><span>Del cuchillo a su mano</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ RESERVA ============ -->
+        <section class="section theme-dark cta-band" aria-labelledby="cta-title">
+            <div class="container">
+                <p class="eyebrow" data-reveal style="margin-bottom:2rem"><span class="num">04</span><span class="rule"></span>Reservas</p>
+                <div class="cta-band-inner">
+                    <h2 class="display" id="cta-title" data-reveal>Véalo desde <em>la barra</em>.</h2>
+                    <div class="cta-band-actions" data-reveal style="--d:.1s">
+                        <button type="button" class="btn btn-gold" data-reserva="mesa">Reservar mesa <svg class="arrow" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5h17M13 1l4 4-4 4"/></svg></button>
+                        <a class="link-line" href="omakase.html">Descubrir el Omakase</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============ PIE ============ -->
+    <footer class="site-footer theme-dark">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <p class="big">Kintsugi <span class="kanji">金継ぎ</span></p>
+                    <p>Sushi de autor en barra de hinoki. Producto de lonja, arroz a temperatura corporal y un cuchillo que no tiene prisa.</p>
+                </div>
+                <div class="footer-col">
+                    <h2>Horario</h2>
+                    <div class="hours">
+                        <p><strong>Martes a sábado</strong>Comida 13:30 – 15:30<br>Cena 20:00 – 23:30</p>
+                        <p><strong>Barra Omakase</strong>Turnos 19:30 y 22:00</p>
+                        <p><strong>Domingo y lunes</strong>Cerrado</p>
+                    </div>
+                </div>
+                <nav class="footer-col" aria-label="Navegación del pie de página">
+                    <h2>Navegación</h2>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="concepto.html">Concepto</a></li>
+                        <li><a href="carta.html">La Carta</a></li>
+                        <li><a href="omakase.html">Omakase</a></li>
+                    </ul>
+                </nav>
+                <div class="footer-col">
+                    <h2>Contacto</h2>
+                    <p class="demo-tag">Proyecto conceptual · Demo interactiva</p>
+                    <button type="button" class="btn btn-gold btn-sm" data-reserva="mesa">Reservar mesa</button>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© <span data-year>2026</span> Kintsugi Madrid</p>
+                <p class="credit">Web demo diseñada por Code by Rusu</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js" defer></script>
 </body>
 </html>

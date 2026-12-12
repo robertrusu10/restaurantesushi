@@ -3,70 +3,310 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Restaurante Sushi | Experiencia Omakase</title>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <title>Omakase — Kintsugi, sushi de autor en Madrid</title>
+    <meta name="description" content="Menú degustación de 15 pases en barra, maridaje de sakes y reserva directa de turno. 160 € por persona.">
+    <meta name="theme-color" content="#121211">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Omakase — Kintsugi, sushi de autor en Madrid">
+    <meta property="og:description" content="Menú degustación de 15 pases en barra, maridaje de sakes y reserva directa de turno. 160 € por persona.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=1200&q=80">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <!-- CABECERA -->
-    <header class="header">
-        <a href="index.html" class="logo">Restaurante Sushi | Code By Rusu<span>.</span></a>
-        <nav class="nav-links">
-            <a href="index.html">Inicio</a>
-            <a href="concepto.html">Concepto</a>
-            <a href="carta.html">La Carta</a>
-            <a href="omakase.html" style="color: var(--gold);">Omakase</a>
-        </nav>
-        <div class="header-right">
-            <a href="#reserva" class="btn-reserva-nav">Reservar Mesa</a>
+    <a class="skip-link" href="#main">Saltar al contenido</a>
+
+    <!-- ============ CABECERA ============ -->
+    <header class="site-header" data-header>
+        <div class="header-inner">
+            <a class="brand" href="index.html" aria-label="Kintsugi, ir al inicio">
+                <span class="brand-mark" aria-hidden="true">金</span>
+                <span class="brand-text"><span class="brand-name">Kintsugi</span><span class="brand-sub">鮨 · Madrid</span></span>
+            </a>
+            <nav class="main-nav" aria-label="Principal">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="concepto.html">Concepto</a></li>
+                    <li><a href="carta.html">La Carta</a></li>
+                    <li><a href="omakase.html" aria-current="page">Omakase</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button type="button" class="btn btn-gold btn-sm" data-reserva="mesa">Reservar mesa</button>
+                <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Abrir menú"><span></span><span></span></button>
+            </div>
         </div>
     </header>
-    <!-- FORMULARIO DE RESERVA -->
-    <section id="reserva" class="booking-section">
-        <div class="booking-container">
-            <div class="section-title" style="margin-bottom: 40px;">
-                <span class="sub-tag">Tu Asiento</span>
-                <h2>Solicitar Reserva</h2>
+
+    <div class="mobile-nav" id="mobile-nav">
+        <ol>
+            <li><a href="index.html"><span>01</span>Inicio</a></li>
+            <li><a href="concepto.html"><span>02</span>Concepto</a></li>
+            <li><a href="carta.html"><span>03</span>La Carta</a></li>
+            <li><a href="omakase.html" aria-current="page"><span>04</span>Omakase</a></li>
+        </ol>
+        <div class="mobile-nav-foot">
+            <p>Martes a sábado · 13:30–15:30 · 20:00–23:30<br>Proyecto conceptual · Demo interactiva</p>
+            <button type="button" class="btn btn-gold btn-block" data-reserva="mesa">Reservar mesa</button>
+        </div>
+    </div>
+
+    <main id="main">
+
+        <!-- ============ HERO OMAKASE ============ -->
+        <section class="hero theme-dark" aria-labelledby="page-title" style="min-height:auto">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow" data-reveal><span class="num">お任せ</span><span class="rule"></span>Experiencia Omakase</p>
+                    <h1 class="display" id="page-title" data-reveal style="--d:.08s">Lo dejo en <em>sus manos</em>.</h1>
+                    <p class="lead" data-reveal style="--d:.16s">Quince pases servidos pieza a pieza a doce comensales. El menú cambia a diario según la lonja y no admite modificaciones: es el itamae quien decide.</p>
+                    <div class="hero-ctas" data-reveal style="--d:.24s">
+                        <button type="button" class="btn btn-gold" data-reserva="omakase">Reservar barra <svg class="arrow" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5h17M13 1l4 4-4 4"/></svg></button>
+                        <a class="link-line" href="#pases">Ver los pases</a>
+                    </div>
+                </div>
+                <figure class="hero-figure" data-reveal style="--d:.12s">
+                    <div class="frame">
+                        <img src="https://images.unsplash.com/photo-1617196034183-421b4917c92d?auto=format&fit=crop&w=900&h=1125&q=78"
+                             srcset="https://images.unsplash.com/photo-1617196034183-421b4917c92d?auto=format&fit=crop&w=600&h=750&q=75 600w,
+                                     https://images.unsplash.com/photo-1617196034183-421b4917c92d?auto=format&fit=crop&w=900&h=1125&q=78 900w"
+                             sizes="(max-width: 960px) 100vw, 40vw"
+                             width="900" height="1125" alt="Piezas de maki sobre fondo negro, una de ellas sostenida con palillos" fetchpriority="high">
+                    </div>
+                    <figcaption><span>Fig. 01 — Barra Omakase</span><span>カウンター</span></figcaption>
+                </figure>
             </div>
-            
-            <form class="booking-form" id="kintsugi-booking">
-                <div class="input-group">
-                    <input type="text" placeholder="Nombre completo" required>
-                    <input type="tel" placeholder="Teléfono de contacto" required>
+            <div class="container hero-meta" data-reveal style="--d:.3s">
+                <dl>
+                    <div><dt>Precio</dt><dd>160 € por persona</dd></div>
+                    <div><dt>Pases</dt><dd>15</dd></div>
+                    <div><dt>Turnos</dt><dd>19:30 · 22:00</dd></div>
+                    <div><dt>Duración</dt><dd>2 h 15 min</dd></div>
+                </dl>
+            </div>
+        </section>
+
+        <!-- ============ 01 · EL RITUAL ============ -->
+        <section class="section theme-paper" aria-labelledby="ritual-title">
+            <div class="container split">
+                <div class="col-a">
+                    <p class="eyebrow" data-reveal><span class="num">01</span><span class="rule"></span>El ritual</p>
+                    <h2 class="h2" id="ritual-title" data-reveal style="margin-top:1.6rem">Una sola barra, un <em>mismo</em> tempo.</h2>
                 </div>
-                <div class="input-group">
-                    <input type="date" required>
-                    <select required class="custom-select">
-                        <option value="" disabled selected>Número de comensales</option>
-                        <option value="1">1 Persona</option>
-                        <option value="2">2 Personas</option>
-                        <option value="3">3 Personas (Máximo en barra)</option>
-                    </select>
+                <div class="col-b prose" data-reveal style="--d:.1s">
+                    <p class="lead" style="color:var(--fg)">El servicio comienza a la vez para todos los comensales. Cada pieza se forma frente a usted y se deposita directamente en su plato de cerámica: está pensada para comerse en los diez segundos siguientes.</p>
+                    <p>El recorrido avanza de lo más ligero a lo más intenso, de los pescados blancos a la grasa del toro, y termina con sopa y algo dulce. Entre pase y pase, el itamae explica el origen de cada pieza si usted lo desea; si prefiere el silencio, también lo respetamos.</p>
                 </div>
-                <button type="submit" class="btn-primary" style="width: 100%; border: none; cursor: pointer;">Confirmar Experiencia</button>
-            </form>
+            </div>
+        </section>
+
+        <!-- ============ 02 · LOS PASES ============ -->
+        <section class="section theme-dark" id="pases" aria-labelledby="pases-title">
+            <div class="container">
+                <header class="section-head section-head--split">
+                    <p class="eyebrow" data-reveal><span class="num">02</span><span class="rule"></span>Los pases</p>
+                    <h2 class="h2" id="pases-title" data-reveal>Un recorrido en <em>seis</em> actos.</h2>
+                    <p class="muted" data-reveal style="--d:.1s">Menú orientativo de esta temporada. Las piezas pueden variar según el producto disponible cada día.</p>
+                </header>
+
+                <div class="acts">
+                    <div class="act" data-reveal>
+                        <div class="act-head">
+                            <span class="roman">I</span>
+                            <h3>Sakizuke <span class="kanji">先付</span></h3>
+                            <p>Aperitivos para despertar el paladar.</p>
+                        </div>
+                        <ol class="courses">
+                            <li class="course"><span class="n">01</span><h4>Ostra gallega, ponzu de yuzu y daikon</h4><p>Fría, salina y cítrica. El primer bocado del mar.</p></li>
+                            <li class="course"><span class="n">02</span><h4>Tofu de sésamo con uni y wasabi fresco</h4><p>Textura sedosa, dulzor yodado.</p></li>
+                        </ol>
+                    </div>
+
+                    <div class="act" data-reveal>
+                        <div class="act-head">
+                            <span class="roman">II</span>
+                            <h3>Tsukuri <span class="kanji">造り</span></h3>
+                            <p>Sashimi cortado al momento.</p>
+                        </div>
+                        <ol class="courses">
+                            <li class="course"><span class="n">03</span><h4>Shima aji y lubina en kombu-jime</h4><p>Pescado blanco curado en alga kombu durante una noche.</p></li>
+                            <li class="course"><span class="n">04</span><h4>Atún rojo en tres tiempos</h4><p>Akami, chutoro y o-toro de almadraba, de lo magro a lo graso.</p></li>
+                        </ol>
+                    </div>
+
+                    <div class="act" data-reveal>
+                        <div class="act-head">
+                            <span class="roman">III</span>
+                            <h3>Yakimono <span class="kanji">焼物</span></h3>
+                            <p>El único paso por el fuego.</p>
+                        </div>
+                        <ol class="courses">
+                            <li class="course"><span class="n">05</span><h4>Nodoguro a la brasa de binchotan</h4><p>Piel crujiente, carne untuosa, sal de Maldon.</p></li>
+                        </ol>
+                    </div>
+
+                    <div class="act" data-reveal>
+                        <div class="act-head">
+                            <span class="roman">IV</span>
+                            <h3>Nigiri <span class="kanji">握り</span></h3>
+                            <p>El corazón del menú: ocho piezas, de la más ligera a la más intensa.</p>
+                        </div>
+                        <ol class="courses">
+                            <li class="course"><span class="n">06</span><h4>Kinmedai aburi</h4><p>Alfonsino con la piel sopleteada y sudachi.</p></li>
+                            <li class="course"><span class="n">07</span><h4>Kohada</h4><p>Sardina japonesa curada en sal y vinagre.</p></li>
+                            <li class="course"><span class="n">08</span><h4>Hotate de Hokkaido</h4><p>Vieira con yuzu y escamas de sal.</p></li>
+                            <li class="course"><span class="n">09</span><h4>Akami zuke</h4><p>Lomo de atún marinado en soja.</p></li>
+                            <li class="course"><span class="n">10</span><h4>Carabinero de Huelva</h4><p>Con el coral de la cabeza emulsionado.</p></li>
+                            <li class="course"><span class="n">11</span><h4>O-toro</h4><p>Ventresca madurada 15 días, apenas sopleteada.</p></li>
+                            <li class="course"><span class="n">12</span><h4>Uni gunkan</h4><p>Erizo de mar en nori recién tostada.</p></li>
+                            <li class="course"><span class="n">13</span><h4>Negitoro temaki</h4><p>Toro picado y takuan, entregado en la mano.</p></li>
+                        </ol>
+                    </div>
+
+                    <div class="act" data-reveal>
+                        <div class="act-head">
+                            <span class="roman">V</span>
+                            <h3>Owan <span class="kanji">椀</span></h3>
+                            <p>Una pausa caliente.</p>
+                        </div>
+                        <ol class="courses">
+                            <li class="course"><span class="n">14</span><h4>Sopa de miso rojo con almejas</h4><p>Dashi de la casa y mitsuba.</p></li>
+                        </ol>
+                    </div>
+
+                    <div class="act" data-reveal>
+                        <div class="act-head">
+                            <span class="roman">VI</span>
+                            <h3>Kanmi <span class="kanji">甘味</span></h3>
+                            <p>El final dulce.</p>
+                        </div>
+                        <ol class="courses">
+                            <li class="course"><span class="n">15</span><h4>Tamago casero y helado de hojicha</h4><p>Tortilla dulce cocinada lentamente, té tostado.</p></li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ 03 · MARIDAJE ============ -->
+        <section class="section theme-paper" aria-labelledby="maridaje-title">
+            <div class="container">
+                <header class="section-head section-head--split">
+                    <p class="eyebrow" data-reveal><span class="num">03</span><span class="rule"></span>Maridaje</p>
+                    <h2 class="h2" id="maridaje-title" data-reveal>Una copa para <em>cada</em> acto.</h2>
+                    <p class="muted" data-reveal style="--d:.1s">Opcional y servido en paralelo al menú. También puede elegir cualquier botella de nuestra <a href="carta.html#bebidas" style="border-bottom:1px solid currentColor">carta de bebidas</a>.</p>
+                </header>
+
+                <div class="pairing-grid">
+                    <article class="pairing" data-reveal>
+                        <div class="top"><h3>Sakes</h3><span class="price">85 €</span></div>
+                        <p>Siete copas de pequeñas bodegas japonesas, de lo seco a lo floral.</p>
+                        <ul>
+                            <li><span>Sakizuke</span><span>Junmai kimoto, frío</span></li>
+                            <li><span>Tsukuri</span><span>Ginjo de Niigata</span></li>
+                            <li><span>Yakimono</span><span>Junmai templado a 45 °C</span></li>
+                            <li><span>Nigiri</span><span>Daiginjo · Nama · Koshu</span></li>
+                            <li><span>Kanmi</span><span>Umeshu añejo</span></li>
+                        </ul>
+                    </article>
+                    <article class="pairing" data-reveal style="--d:.08s">
+                        <div class="top"><h3>Sin alcohol</h3><span class="price">45 €</span></div>
+                        <p>Cinco elaboraciones de la casa a partir de tés japoneses y fermentados.</p>
+                        <ul>
+                            <li><span>Sakizuke</span><span>Sencha frío y yuzu</span></li>
+                            <li><span>Tsukuri</span><span>Kombucha de shiso</span></li>
+                            <li><span>Yakimono</span><span>Hojicha ahumado</span></li>
+                            <li><span>Nigiri</span><span>Gyokuro en frío</span></li>
+                            <li><span>Kanmi</span><span>Amazake de arroz</span></li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ 04 · NORMAS ============ -->
+        <section class="section-tight theme-paper" aria-labelledby="normas-title" style="padding-top:0">
+            <div class="container">
+                <p class="eyebrow" data-reveal style="margin-bottom:1.6rem"><span class="num">04</span><span class="rule"></span>Normas de la casa</p>
+                <h2 class="visually-hidden" id="normas-title">Normas de la casa</h2>
+                <ol class="rules">
+                    <li data-reveal><span class="n">一</span><h3>Puntualidad</h3><p>El servicio comienza a la vez para todos los comensales. Le rogamos que llegue diez minutos antes de su turno.</p></li>
+                    <li data-reveal style="--d:.06s"><span class="n">二</span><h3>Sin perfumes intensos</h3><p>Para no interferir con los aromas del pescado y del arroz, ni con la experiencia de los demás.</p></li>
+                    <li data-reveal style="--d:.12s"><span class="n">三</span><h3>Alergias</h3><p>Por la naturaleza del menú no podemos adaptarlo a dietas veganas ni a alergias al pescado o al marisco.</p></li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ============ 05 · RESERVA DIRECTA ============ -->
+        <section class="section theme-dark" id="reserva" aria-labelledby="reserva-directa-title">
+            <div class="container">
+                <header class="section-head section-head--split">
+                    <p class="eyebrow" data-reveal><span class="num">05</span><span class="rule"></span>Reserva directa</p>
+                    <h2 class="h2" id="reserva-directa-title" data-reveal>Elija su <em>turno</em>.</h2>
+                    <p class="muted" data-reveal style="--d:.1s">De martes a sábado. Máximo cuatro personas por reserva en barra. Para grupos mayores o la sala privada, indíquelo en las observaciones de la reserva.</p>
+                </header>
+                <div class="turns">
+                    <button type="button" class="turn" data-reserva="omakase" data-hora="19:30" data-reveal>
+                        <span class="label">Primer turno</span>
+                        <span class="time">19:30</span>
+                        <span class="desc">Ideal para una cena sin prisa. Termina hacia las 21:45.</span>
+                        <span class="link-line">Reservar a las 19:30 <svg class="arrow" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5h17M13 1l4 4-4 4"/></svg></span>
+                    </button>
+                    <button type="button" class="turn" data-reserva="omakase" data-hora="22:00" data-reveal style="--d:.08s">
+                        <span class="label">Segundo turno</span>
+                        <span class="time">22:00</span>
+                        <span class="desc">Más íntimo, con la barra a media luz. Termina hacia la medianoche.</span>
+                        <span class="link-line">Reservar a las 22:00 <svg class="arrow" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M0 5h17M13 1l4 4-4 4"/></svg></span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============ PIE ============ -->
+    <footer class="site-footer theme-dark">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <p class="big">Kintsugi <span class="kanji">金継ぎ</span></p>
+                    <p>Sushi de autor en barra de hinoki. Producto de lonja, arroz a temperatura corporal y un cuchillo que no tiene prisa.</p>
+                </div>
+                <div class="footer-col">
+                    <h2>Horario</h2>
+                    <div class="hours">
+                        <p><strong>Martes a sábado</strong>Comida 13:30 – 15:30<br>Cena 20:00 – 23:30</p>
+                        <p><strong>Barra Omakase</strong>Turnos 19:30 y 22:00</p>
+                        <p><strong>Domingo y lunes</strong>Cerrado</p>
+                    </div>
+                </div>
+                <nav class="footer-col" aria-label="Navegación del pie de página">
+                    <h2>Navegación</h2>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="concepto.html">Concepto</a></li>
+                        <li><a href="carta.html">La Carta</a></li>
+                        <li><a href="omakase.html">Omakase</a></li>
+                    </ul>
+                </nav>
+                <div class="footer-col">
+                    <h2>Contacto</h2>
+                    <p class="demo-tag">Proyecto conceptual · Demo interactiva</p>
+                    <button type="button" class="btn btn-gold btn-sm" data-reserva="mesa">Reservar mesa</button>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© <span data-year>2026</span> Kintsugi Madrid</p>
+                <p class="credit">Web demo diseñada por Code by Rusu</p>
+            </div>
         </div>
-    </section>
+    </footer>
 
-    <!-- SECCIÓN OMAKASE -->
-    <section style="padding: 160px 10% 80px; text-align: center; max-width: 800px; margin: 0 auto;">
-        <span class="sub-tag">Lo dejo en tus manos</span>
-        <h1 style="font-size: 3.5rem; margin-bottom: 20px;">Menú Omakase</h1>
-        <p style="color: var(--text-muted); line-height: 1.8; margin-bottom: 40px;">
-            Un viaje sensorial de 15 pases guiado por nuestro Itamae. El menú cambia a diario en función de la disponibilidad del mejor producto en las lonjas y no admite modificaciones.
-        </p>
-        <h3 style="font-size: 2rem; color: var(--gold); margin-bottom: 50px;">160 € / Persona</h3>
-
-        <div style="background: var(--bg-surface); padding: 40px; border: 1px solid rgba(255,255,255,0.05); text-align: left;">
-            <h4 style="font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; margin-bottom: 15px; color: var(--gold);">Normas de la casa</h4>
-            <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 20px; font-size: 0.9rem;">
-                <li>Se ruega estricta puntualidad. El servicio comienza simultáneamente para todos los comensales.</li>
-                <li>No se permite el uso de perfumes intensos para no interferir con los aromas del pescado.</li>
-                <li>Por la naturaleza del menú, no podemos adaptar opciones veganas o para alergias al pescado/marisco.</li>
-            </ul>
-        </div>
-    </section>
-
+    <script src="js/app.js" defer></script>
 </body>
 </html>
