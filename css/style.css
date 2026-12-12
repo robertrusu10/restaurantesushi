@@ -489,7 +489,8 @@ html.nav-open, html.modal-open { overflow: hidden; }
     gap: 2rem;
     padding-block: 2rem;
 }
-.hero-copy .display { margin-right: -12%; }
+.hero-copy { min-width: 0; padding-right: clamp(8px, 3vw, 56px); }
+.hero .display { font-size: clamp(2.9rem, 5.6vw, 6.25rem); overflow-wrap: break-word; }
 .hero-ctas { display: flex; flex-wrap: wrap; align-items: center; gap: 1.2rem 2rem; margin-top: .5rem; }
 
 .hero-figure {
@@ -574,7 +575,7 @@ figcaption, .caption {
     gap: 2.4rem clamp(16px, 2vw, 32px);
     align-items: end;
 }
-.page-hero-grid > .page-hero-copy { grid-column: 1 / span 8; display: grid; gap: 1.8rem; }
+.page-hero-grid > .page-hero-copy { grid-column: 1 / span 8; display: grid; gap: 1.8rem; min-width: 0; padding-right: clamp(8px, 3vw, 56px); }
 .page-hero-grid > .page-hero-aside { grid-column: 9 / -1; display: grid; gap: 1.4rem; }
 .page-hero .bg-kanji {
     position: absolute;
@@ -591,7 +592,7 @@ figcaption, .caption {
 
 @media (max-width: 960px) {
     .hero-copy { grid-column: 1 / -1; }
-    .hero-copy .display { margin-right: 0; }
+    .hero-copy { padding-right: 0; }
     .hero-figure { grid-column: 1 / -1; margin-top: 2.5rem; }
     .hero-figure .frame { aspect-ratio: 16 / 11; }
     .hero-vertical { display: none; }
